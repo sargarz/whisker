@@ -1,7 +1,4 @@
 # Whisker: Draw a Digit, Get That Many Cats
-
-![status](https://img.shields.io/badge/status-Work%20in%20Progress-red)
-
 [Whisker](https://web-whisker.vercel.app/) is a web app that uses a custom-built neural network to recognize handwritten digits (0–9). When a user draws a number and submits it, Whisker predicts the digit and displays that number of cats on screen.
 
 ---
